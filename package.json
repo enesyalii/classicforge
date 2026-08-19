@@ -1,0 +1,72 @@
+{
+  "name": "classicforge",
+  "productName": "ClassicForge",
+  "version": "1.0.0",
+  "description": "Drag-and-drop studio for eMule- and HexChat-style Windows GUIs",
+  "main": "electron/main.js",
+  "author": "ClassicForge",
+  "license": "MIT",
+  "homepage": "./",
+  "scripts": {
+    "start": "npx --yes serve web -p 4173",
+    "web": "npx --yes serve web -p 4173",
+    "electron": "electron .",
+    "icon": "node scripts/generate-icon.js",
+    "dist": "npm run icon && electron-builder --win nsis",
+    "dist:dir": "npm run icon && electron-builder --win nsis --dir"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "app.classicforge.studio",
+    "productName": "ClassicForge",
+    "copyright": "Copyright © 2026 ClassicForge",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "electron/**/*",
+      "web/**/*",
+      "package.json"
+    ],
+    "extraMetadata": {
+      "main": "electron/main.js"
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "artifactName": "ClassicForge-Setup-${version}.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "allowElevation": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "ClassicForge",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "include": "installer/classicforge.nsh",
+      "license": "LICENSE",
+      "displayLanguageSelector": false,
+      "installerSidebar": null,
+      "uninstallDisplayName": "ClassicForge",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

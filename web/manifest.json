@@ -1,0 +1,12 @@
+{
+  "name": "ClassicForge",
+  "short_name": "ClassicForge",
+  "description": "Drag-and-drop studio for eMule- and HexChat-style GUIs",
+  "start_url": "designer.html",
+  "display": "standalone",
+  "background_color": "#1a1d23",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

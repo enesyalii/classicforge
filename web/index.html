@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClassicForge — drag-and-drop GUIs like eMule and HexChat</title>
+  <meta name="description" content="Visual studio for classic Windows interfaces. Drag widgets, theme them like eMule or HexChat, export HTML, or install the Windows app." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true"></span>
+      ClassicForge
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#themes">Themes</a>
+      <a href="#download">Download</a>
+      <a class="btn btn-solid" href="designer.html">Open designer</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Win32 · MFC · IRC · P2P</p>
+        <h1>Build GUIs that look like <em>eMule</em> and <em>HexChat</em>.</h1>
+        <p class="lede">
+          A visual, drag-and-drop studio for classic Windows chrome: menus, toolbars,
+          splitters, list views, channel trees, chat logs, nick lists, and status bars.
+          Design in the browser or install the desktop app.
+        </p>
+        <div class="cta">
+          <a class="btn btn-solid lg" href="designer.html">Launch web studio</a>
+          <a class="btn btn-ghost lg" href="#download">Windows installer</a>
+        </div>
+        <p class="fine">No account. Designs save in your browser. Export a standalone HTML window.</p>
+      </div>
+      <div class="hero-stage" aria-hidden="true">
+        <div class="mini-win theme-emule">
+          <div class="mini-title">eMule 0.50a</div>
+          <div class="mini-menu">File&nbsp;&nbsp;View&nbsp;&nbsp;Tools&nbsp;&nbsp;Help</div>
+          <div class="mini-body">
+            <div class="mini-side">
+              <i></i><i></i><i class="on"></i><i></i>
+            </div>
+            <div class="mini-list">
+              <b></b><b></b><b></b><b></b><b></b>
+            </div>
+          </div>
+          <div class="mini-status"></div>
+        </div>
+        <div class="mini-win theme-hexchat">
+          <div class="mini-title">HexChat — #classicforge</div>
+          <div class="mini-menu">File&nbsp;&nbsp;View&nbsp;&nbsp;Server&nbsp;&nbsp;Settings</div>
+          <div class="mini-irc">
+            <div class="mini-tree"></div>
+            <div class="mini-chat">
+              <span class="t">12:04</span> <span class="n">mira</span> dropped a splitter on the canvas<br />
+              <span class="t">12:04</span> <span class="n">hex</span> looks like 2004 in the best way
+            </div>
+            <div class="mini-nicks"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2>What you get</h2>
+      <div class="cards">
+        <article>
+          <h3>Drag and drop</h3>
+          <p>Pull list views, IRC trees, chat logs, and 3D buttons onto a live Windows canvas. Nest them in boxes, tabs, and splitters.</p>
+        </article>
+        <article>
+          <h3>Starter templates</h3>
+          <p>One click loads an eMule-style client (queues, servers, shared files) or a HexChat-style IRC layout (tree, buffer, nick list).</p>
+        </article>
+        <article>
+          <h3>Classic themes</h3>
+          <p>eMule gray, HexChat dark, Windows 2000, and Luna blue. Title bars, sunken edits, and column headers stay era-correct.</p>
+        </article>
+        <article>
+          <h3>Export HTML</h3>
+          <p>Download a single HTML file that renders your window without the designer chrome. Share a mock, or keep iterating.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="themes" class="section">
+      <h2>Made for that look</h2>
+      <ul class="theme-list">
+        <li><strong>eMule</strong> — category strip, transfer lists, 3D toolbars, connection status.</li>
+        <li><strong>HexChat</strong> — network tree, colored nicks, topic bar, user list, input prompt.</li>
+        <li><strong>Win32 chrome</strong> — menus, group boxes, progress bars, combo boxes, status panes.</li>
+      </ul>
+    </section>
+
+    <section id="download" class="section download">
+      <h2>Website or Windows app</h2>
+      <p>The studio is this website. The NSIS installer wraps the same designer in a desktop window with Start Menu and desktop shortcuts.</p>
+      <div class="cta">
+        <a class="btn btn-solid lg" href="designer.html">Use it in the browser</a>
+        <a class="btn btn-ghost lg" id="installer-link" href="https://github.com/enesyalii/classicforge/releases/latest">Download Windows installer</a>
+      </div>
+      <p class="fine">Installer: NSIS, per-user or custom folder, x64 Windows. Build locally with <code>npm run dist</code> if a hosted build is not attached yet.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>ClassicForge — visual GUI studio</span>
+    <a href="designer.html">Designer</a>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
